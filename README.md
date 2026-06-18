@@ -48,7 +48,11 @@ Always exploring new tools. Always improving what I already know.
   </a>
   
   <a href="https://docs.rockylinux.org/10/books/learning_bash/03-data-entry-and-manipulations/" target="_blank">
-      <img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="BASH"/>
+      <img src="https://img.shields.io/badge/BASH-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="BASH"/>
+  </a>
+
+  <a href="https://www.linux.org/" target="_blank">
+      <img src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   </a>
 
 </p>
@@ -63,6 +67,14 @@ Always exploring new tools. Always improving what I already know.
 
   <a href="https://docs.djangoproject.com/en/6.1/" target="_blank">
       <img src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  </a>
+
+  <a href="https://https://docs.aiohttp.org/en/stable/index.html" target="_blank">
+        <img src="https://img.shields.io/badge/AIOHTTP-%23181717.svg?style=for-the-badge&logo=aiohttp&logoColor=white" alt="AIOhttp"/>
+  </a>
+
+  <a href="https://www.python-httpx.org/" target="_blank">
+        <img src="https://img.shields.io/badge/HTTPX-%23181717.svg?style=for-the-badge&logo=httpx&logoColor=white" alt="HTTPx"/>
   </a>
   
   <a href="https://aiogram.dev/" target="_blank">
@@ -79,6 +91,10 @@ Always exploring new tools. Always improving what I already know.
   
   <a href="https://pydantic.dev/docs/validation/latest/get-started/" target="_blank">
       <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
+  </a>
+
+  <a href="https://jwt.io/" target="_blank">
+      <img src="https://img.shields.io/badge/JWT-%23181717.svg?style=for-the-badge&logo=httpx&logoColor=white" alt="JWT"/>
   </a>
 
 </p>
@@ -103,6 +119,10 @@ Always exploring new tools. Always improving what I already know.
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="GIT"/>
   </a>
 
+  <a href="https://about.gitlab.com/solutions/continuous-integration/" target="_blank">
+      <img src="https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLabCI"/>
+  </a>
+
 </p>
 
 ---
@@ -121,10 +141,6 @@ Always exploring new tools. Always improving what I already know.
   
   <a href="https://www.ffmpeg.org/" target="_blank">
     <img src="https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c" alt="FFmpeg"/>
-  </a>
-
-  <a href="https://about.gitlab.com/solutions/continuous-integration/" target="_blank">
-      <img src="https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLabCI"/>
   </a>
 
 </p>
@@ -148,7 +164,6 @@ Always exploring new tools. Always improving what I already know.
 </p>
 
 ---
-
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/852918616852135976) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Dvoix) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/dvoix_dev) 
