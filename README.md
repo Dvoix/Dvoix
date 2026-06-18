@@ -72,7 +72,7 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://www.postgresql.org/" target="_blank">
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   </a>
-  <a href="https://docs.pypi.org/" target="_blank">
+  <a href="https://redis.readthedocs.io/en/latest/" target="_blank">
     <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   </a>
   <a href="https://docs.docker.com/?_gl=1*c8ww48*_gcl_au*NDc2Mjk0Nzk3LjE3Nzk4ODYzMjE.*_ga*MjEyMTg4MTgzOC4xNzc5ODg2MzIx*_ga_XJWPQMJYHQ*czE3ODE3OTU1MjUkbzMkZzEkdDE3ODE3OTU1MjYkajU5JGwwJGgw" target="_blank">
@@ -98,5 +98,15 @@ Always exploring new tools. Always improving what I already know.
       <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
   </a>
 </p>
+
+---
+
+
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/852918616852135976) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Dvoix) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/dvoix_dev) 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Dvoix&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Dvoix&theme=prussian&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Dvoix&theme=prussian&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
