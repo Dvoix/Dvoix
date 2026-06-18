@@ -156,4 +156,3 @@ Always exploring new tools. Always improving what I already know.
 ![](https://github-readme-stats.shion.dev/api?username=Dvoix&theme=prussian&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Dvoix&theme=prussian&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Dvoix&theme=prussian&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-badge&logo=prettier&logoColor=black) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
