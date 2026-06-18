@@ -70,7 +70,7 @@ Always exploring new tools. Always improving what I already know.
   </a>
 
   <a href="https://https://docs.aiohttp.org/en/stable/index.html" target="_blank">
-        <img src="https://img.shields.io/badge/AIOHTTP-%23181717.svg?style=for-the-badge&logo=aiohttp&logoColor=white" alt="AIOhttp"/>
+        <img src="https://img.shields.io/badge/AIOHTTP-%23181717.svg?style=for-the-badge&logo=aiohttp&logoColor=blue" alt="AIOhttp"/>
   </a>
 
   <a href="https://www.python-httpx.org/" target="_blank">
