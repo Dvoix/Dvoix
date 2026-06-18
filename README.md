@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <b>Building coll stuff.</b><br><br>
+<b>Building cool stuff.</b><br><br>
   📍Ukraine &nbsp;•&nbsp; 🐍 Python &nbsp;•&nbsp; ⚡ FastAPI &nbsp;•&nbsp; 🤖 Aiogram 3
 </p>
 
@@ -38,23 +38,32 @@ Always exploring new tools. Always improving what I already know.
 **Languages & Core**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+   <a href="https://www.python.org/" target="_blank">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+   </a>
+  
+  <a href="https://www.postgresql.org/docs/current/sql.html" target="_blank">
+      <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
 **Frameworks & Libraries**
 
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <a href="https://fastapi.tiangolo.com/" target="_blank">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+    </a>
   <img src="https://img.shields.io/badge/Aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLAlchemy-FF4154?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Alembic-FF4154?style=for-the-badge&logo=alembic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
 </p>
 
 **Databases & DevOps**
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <a href="https://www.postgresql.org/" target="_blank">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  </a>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -65,8 +74,16 @@ Always exploring new tools. Always improving what I already know.
 ## 🌱 Currently Learning
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-white?style=for-the-badge&logo=pandas&logoColor=black&color=white"/>
+  <a href="https://pandas.pydata.org/docs/getting_started/index.html" target="_blank">
+  <img src="https://img.shields.io/badge/Pandas-white?style=for-the-badge&logo=pandas&logoColor=black&color=white" alt="Pandas"/>
+  </a>
+  <a href="https://docs.langchain.com/oss/python/langchain/overview" target="_blank">
+    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="Langchain"/>
+  </a>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
 </p>
 
 ---
+
+
+
