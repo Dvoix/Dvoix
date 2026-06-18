@@ -52,8 +52,12 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://fastapi.tiangolo.com/" target="_blank">
         <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
     </a>
-  <img src="https://img.shields.io/badge/Aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-FF4154?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <a href="https://aiogram.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Aiogram 3"/>
+  </a>
+  <a href="https://www.sqlalchemy.org/" target="_blank">
+    <img src="https://img.shields.io/badge/SQLAlchemy-FF4154?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  </a>
   <img src="https://img.shields.io/badge/Alembic-FF4154?style=for-the-badge&logo=alembic&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
 </p>
@@ -80,7 +84,9 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://docs.langchain.com/oss/python/langchain/overview" target="_blank">
     <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="Langchain"/>
   </a>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
+  <a href="https://nginx.org/" target="_blank">
+      <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx">
+  </a>
 </p>
 
 ---
