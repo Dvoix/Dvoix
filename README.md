@@ -1,16 +1,72 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</p>
 
-<!--
-**Dvoix/Dvoix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Dvoix+%F0%9F%91%8B;Python+Backend+Developer;Bot+%26+API+Web+Scraping;Clean+code%2C+real+impact." alt="Typing SVG" />
+</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Building coll stuff.</b><br><br>
+  📍Ukraine &nbsp;•&nbsp; 🐍 Python &nbsp;•&nbsp; ⚡ FastAPI &nbsp;•&nbsp; 🤖 Aiogram 3
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://t.me/NODZKASTULA">
+    <img src="https://img.shields.io/badge/Telegram-ME-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Dvoix">
+    <img src="https://img.shields.io/badge/GitHub-Dvoix-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<br>
+
+---
+
+## 👨‍💻 About Me
+
+Python developer focused on backend systems and Telegram bots. I build things that are fast, reliable, and actually useful. My stack is centered around async Python — FastAPI for APIs, Aiogram 3 for bots, PostgreSQL for data, Docker to ship it all.
+
+Always exploring new tools. Always improving what I already know.
+
+---
+
+## 🛠 Tech Stack
+
+**Languages & Core**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
+
+**Frameworks & Libraries**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Aiogram_3-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-FF4154?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+</p>
+
+**Databases & DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-white?style=for-the-badge&logo=pandas&logoColor=black&color=white"/>
+</p>
+
+---
