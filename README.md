@@ -58,8 +58,12 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://www.sqlalchemy.org/" target="_blank">
     <img src="https://img.shields.io/badge/SQLAlchemy-FF4154?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
   </a>
-  <img src="https://img.shields.io/badge/Alembic-FF4154?style=for-the-badge&logo=alembic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+  <a href="https://alembic.sqlalchemy.org/en/latest/" target="_blank">
+    <img src="https://img.shields.io/badge/Alembic-FF4154?style=for-the-badge&logo=alembic&logoColor=white"/>
+  </a>
+  <a href="https://pydantic.dev/docs/validation/latest/get-started/" target="_blank">
+    <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
+  </a>
 </p>
 
 **Databases & DevOps**
@@ -68,9 +72,15 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://www.postgresql.org/" target="_blank">
     <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   </a>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <a href="https://docs.pypi.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  </a>
+  <a href="https://docs.docker.com/?_gl=1*c8ww48*_gcl_au*NDc2Mjk0Nzk3LjE3Nzk4ODYzMjE.*_ga*MjEyMTg4MTgzOC4xNzc5ODg2MzIx*_ga_XJWPQMJYHQ*czE3ODE3OTU1MjUkbzMkZzEkdDE3ODE3OTU1MjYkajU5JGwwJGgw" target="_blank">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -90,6 +100,3 @@ Always exploring new tools. Always improving what I already know.
 </p>
 
 ---
-
-
-
