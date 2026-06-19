@@ -42,6 +42,10 @@ Always exploring new tools. Always improving what I already know.
   <a href="https://www.python.org/" target="_blank">
       <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"/>
    </a>
+
+   <a href="https://en.wikipedia.org/wiki/Asynchrony_(computer_programming)" target="_blank">
+        <img src="https://img.shields.io/badge/Async-%23181717.svg?style=for-the-badge&logo=async&logoColor=white" alt="Async"/>
+  </a>
   
   <a href="https://www.postgresql.org/docs/current/sql.html" target="_blank">
       <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
@@ -65,11 +69,7 @@ Always exploring new tools. Always improving what I already know.
         <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   </a>
 
-  <a href="https://docs.djangoproject.com/en/6.1/" target="_blank">
-      <img src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-  </a>
-
-  <a href="https://https://docs.aiohttp.org/en/stable/index.html" target="_blank">
+  <a href="https://docs.aiohttp.org/en/stable/index.html" target="_blank">
         <img src="https://img.shields.io/badge/AIOHTTP-%23181717.svg?style=for-the-badge&logo=aiohttp&logoColor=blue" alt="AIOhttp"/>
   </a>
 
@@ -144,6 +144,16 @@ Always exploring new tools. Always improving what I already know.
   </a>
 
 </p>
+
+---
+
+**Backend Skills**
+- REST API Design
+- Async Programming
+- Database Design
+- API Integrations
+
+---
 
 ## 🌱 Currently Learning
 
