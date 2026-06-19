@@ -125,8 +125,6 @@ Always exploring new tools. Always improving what I already know.
 
 </p>
 
----
-
 **Dev Tools**
 
 <p>
